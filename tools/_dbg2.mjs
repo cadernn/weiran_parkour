@@ -1,0 +1,13 @@
+import puppeteer from "puppeteer-core";
+const b = await puppeteer.launch({executablePath:"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:"new",args:["--no-sandbox"]});
+const p = await b.newPage(); await p.setViewport({width:1280,height:720});
+p.on("pageerror",e=>console.log("E:",e.message));
+await p.goto("http://localhost:4178/",{waitUntil:"networkidle2"});
+await new Promise(r=>setTimeout(r,4000));
+await p.screenshot({path:"/tmp/ref/b5/t0.png"});
+console.log("s",JSON.stringify(await p.evaluate(()=>({sc:window.__game.scene.getScenes(true).map(s=>s.scene.key),w:window.game?.scale?.width}))));
+await p.mouse.click(640,400); await new Promise(r=>setTimeout(r,1500));
+await p.keyboard.press("Space"); await new Promise(r=>setTimeout(r,1500));
+console.log("s2",JSON.stringify(await p.evaluate(()=>window.__game.scene.getScenes(true).map(s=>s.scene.key))));
+await p.screenshot({path:"/tmp/ref/b5/t1.png"});
+await b.close();

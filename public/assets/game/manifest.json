@@ -1,0 +1,147 @@
+{
+ "idle": 4,
+ "run": 6,
+ "air": 4,
+ "slide": 1,
+ "stumble": 1,
+ "player_canvas": [
+  125,
+  113
+ ],
+ "fp": 8,
+ "dp": 6,
+ "sp": 5,
+ "fx": 8,
+ "it": 8,
+ "spit": 6,
+ "train": 1,
+ "goal": 5,
+ "en": 5,
+ "candy_props": 7,
+ "clockwork_props": 7,
+ "crystal_props": 7,
+ "dino_props": 7,
+ "ghost_props": 7,
+ "mushroom_props": 7,
+ "nightcity_props": 7,
+ "ocean_props": 7,
+ "pirate_props": 7,
+ "rainbow_props": 7,
+ "sakura_props": 7,
+ "sky_props": 7,
+ "snowvillage_props": 7,
+ "space_props": 7,
+ "toyfactory_props": 7,
+ "volcano_props": 7,
+ "candy_enemies": 5,
+ "clockwork_enemies": 5,
+ "crystal_enemies": 5,
+ "dino_enemies": 5,
+ "ghost_enemies": 5,
+ "mushroom_enemies": 5,
+ "nightcity_enemies": 5,
+ "ocean_enemies": 5,
+ "pirate_enemies": 5,
+ "rainbow_enemies": 5,
+ "sakura_enemies": 5,
+ "sky_enemies": 5,
+ "snowvillage_enemies": 5,
+ "space_enemies": 5,
+ "toyfactory_enemies": 5,
+ "volcano_enemies": 5,
+ "candy_tiles": 16,
+ "candy_strip": [
+  89,
+  31
+ ],
+ "clockwork_tiles": 16,
+ "clockwork_strip": [
+  89,
+  46
+ ],
+ "crystal_tiles": 16,
+ "crystal_strip": [
+  89,
+  46
+ ],
+ "desert_tiles": 12,
+ "desert_strip": [
+  83,
+  53
+ ],
+ "dino_tiles": 16,
+ "dino_strip": [
+  89,
+  44
+ ],
+ "forest_tiles": 12,
+ "forest_strip": [
+  115,
+  51
+ ],
+ "ghost_tiles": 16,
+ "ghost_strip": [
+  89,
+  45
+ ],
+ "mushroom_tiles": 16,
+ "mushroom_strip": [
+  89,
+  43
+ ],
+ "nightcity_tiles": 16,
+ "nightcity_strip": [
+  89,
+  46
+ ],
+ "ocean_tiles": 16,
+ "ocean_strip": [
+  89,
+  46
+ ],
+ "pirate_tiles": 16,
+ "pirate_strip": [
+  89,
+  45
+ ],
+ "rainbow_tiles": 16,
+ "rainbow_strip": [
+  89,
+  46
+ ],
+ "sakura_tiles": 16,
+ "sakura_strip": [
+  89,
+  45
+ ],
+ "sky_tiles": 16,
+ "sky_strip": [
+  89,
+  31
+ ],
+ "snow_tiles": 20,
+ "snow_strip": [
+  71,
+  37
+ ],
+ "snowvillage_tiles": 16,
+ "snowvillage_strip": [
+  89,
+  46
+ ],
+ "space_tiles": 16,
+ "space_strip": [
+  71,
+  37
+ ],
+ "toyfactory_tiles": 16,
+ "toyfactory_strip": [
+  89,
+  31
+ ],
+ "volcano_tiles": 16,
+ "volcano_strip": [
+  89,
+  46
+ ]
+}
